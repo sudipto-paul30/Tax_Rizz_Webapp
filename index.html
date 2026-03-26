@@ -3,434 +3,325 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Website</title>
+    <title>Tax-Rizz</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/media-queries.css" />
   </head>
   <body>
-    <!-- top banner -->
-    <div class="top-banner">
-      <div class="container">
-        <div class="small-bold-text banner-text">
-          📢Figma prototype testing just got a whole lot better! Readmore
-        </div>
-      </div>
-    </div>
 
-    <!-- nav bar -->
+
     <nav>
       <div class="container main-nav flex">
         <a href="#" class="company-logo">
-          <img src="./assets/asset 0.png" alt="Company logo" />
+          <img src="https://taxrizz.com.au/wp-content/uploads/2024/03/tax-rizz-svg-01-01-1-1.svg" alt="Company logo" />
         </a>
         <div class="nav-links" id="nav-links">
           <ul class="flex">
-            <li><a href="#products" class="hover-link">Products</a></li>
-            <li><a href="#customers" class="hover-link">Customers</a></li>
-            <li><a href="#pricing" class="hover-link">Pricing</a></li>
-            <li><a href="#resources" class="hover-link">Resources</a></li>
-            <li><a href="#" class="hover-link secondary-button">Sign in</a></li>
-            <li><a href="#" class="hover-link primary-button">Sign up</a></li>
+            <li><a href="#home" class="hover-link">Home</a></li>
+            <li><a href="#about" class="hover-link">About</a></li>
+            <li><a href="#services" class="hover-link">Services</a></li>
+            <li><a href="#industries" class="hover-link">Industries</a></li>
+            <li><a href="#gallery" class="hover-link">Gallery</a></li>
+            <li><a href="#blog" class="hover-link">Blog</a></li>
+            <li><a href="#contact" class="hover-link">Contact</a></li>
+            <li><a href="#" class="hover-link primary-button">Lodge My Tax Return</a></li>
           </ul>
         </div>
-        <a href="#" class="nav-toggle hover-link" id="nav-toggle">
-          <i class="fa-solid fa-bars"></i>
-        </a>
       </div>
     </nav>
 
     <!-- header section -->
-    <header>
+    <header id="home">
       <div class="container header-section flex">
         <div class="header-left">
-          <h1>Design Confidently</h1>
+          <h1>Trusted accounting service for primary producers with verified results.</h1>
           <p>
-            UsabilityHub is a remote user research platform that takes the
-            guesswork out of design decisions by validating them with real
-            users.
+            At Tax Rizz, we specialize in providing comprehensive solutions tailored to meet the unique accounting needs of businesses across various industries.
           </p>
-          <a href="#" class="primary-button get-started-btn">Getting Started</a>
+          <div>
+            <a href="#" class="secondary-button get-started-btn">Get Started</a>
+            <i class="fa-solid fa-arrow-up-long arrow1"></i>
+          </div>
         </div>
         <div class="header-right">
-          <img src="./assets/asset 1.jpeg" alt="hero image" />
+          <img src="./assets/group_img.jpg" alt="hero image" />
+          <i class="fa-solid fa-arrow-up-long arrow2"></i>
         </div>
       </div>
     </header>
 
-    <!-- companies section -->
-    <section class="companies-sections" id="products">
+    <!-- industries section -->
+    <section class="industries-sections" id="industries">
       <div class="container">
+        <h1>Industriess We Serve</h1>
+
+        <div class="toggle-section">
+          <input type="checkbox" id="toggle" class="toggle-input">
+          <label for="toggle" class="toggle-container">
+            <div class="toggle-slider"></div>
+            <span class="toggle-label label-left">Agribusiness</span>
+            <span class="toggle-label label-right">Others</span>
+          </label>
+        </div>
+
         <div class="small-bold-text companies-header">
-          The world’s best companies rely on UsabilityHub to make better design
-          decisions.
+          <h4>We didn't stumble into agricultural accounting - we chose it, we've built our practice around something more fundamental: the people who feed us.</h6>
+          <p>With over 8 years of experience working exclusively with horticulture farmers and livestock producers across New South Wales (NSW), Queensland and Victoria, <br>we understand the rhythm of farm life.</p>
         </div>
-        <div class="logos flex">
-          <img class="logo" src="./assets/asset 2.png" alt="" />
-          <img class="logo" src="./assets/asset 3.png" alt="" />
-          <img class="logo" src="./assets/asset 4.png" alt="" />
-          <img class="logo" src="./assets/asset 5.png" alt="" />
-          <img class="logo" src="./assets/asset 6.png" alt="" />
-          <img class="logo" src="./assets/asset 7.svg" alt="" />
-          <img class="logo" src="./assets/asset 8.png" alt="" />
+
+        <div class="view-btn-container">
+          <a href="#" class="secondary-button view-btn">View More</a>
+          <i class="fa-solid fa-arrow-up-long view-btn-arrow"></i>
         </div>
+
       </div>
     </section>
+  
 
-    <!-- features section -->
-    <section class="features-section" id="customers">
-      <div class="container">
-        <div class="features-header">
-          <h2 class="features-heading-text">
-            Your user research Swiss Army knife
-          </h2>
-          <a class="secondary-button" href="#"
-            >See All Features <i class="fa-solid fa-right-long"></i
-          ></a>
-        </div>
-        <div class="features-area flex">
-          <div class="features-card flex">
-            <img src="./assets/asset 9.svg" alt="" />
-            <h3>Card Sorting</h3>
-            <p>Discover how people group and label information.</p>
-            <a href="#" class="secondary-button"
-              >Learn More <i class="fa-solid fa-right-long"></i
-            ></a>
-          </div>
-          <div class="features-card flex">
-            <img src="./assets/asset 10.svg" alt="" />
-            <h3>Prototype Text</h3>
-            <p>Discover how people group and label information.</p>
-            <a href="#" class="secondary-button"
-              >Learn More <i class="fa-solid fa-right-long"></i
-            ></a>
-          </div>
-          <div class="features-card flex">
-            <img src="./assets/asset 11.svg" alt="" />
-            <h3>First Click Tests</h3>
-            <p>Discover how people group and label information.</p>
-            <a href="#" class="secondary-button"
-              >Learn More <i class="fa-solid fa-right-long"></i
-            ></a>
-          </div>
-          <div class="features-card flex">
-            <img src="./assets/asset 12.svg" alt="" />
-            <h3>Design Surveys</h3>
-            <p>Discover how people group and label information.</p>
-            <a href="#" class="secondary-button"
-              >Learn More <i class="fa-solid fa-right-long"></i
-            ></a>
-          </div>
-          <div class="features-card flex">
-            <img src="./assets/asset 13.svg" alt="" />
-            <h3>Preference Tests</h3>
-            <p>Discover how people group and label information.</p>
-            <a href="#" class="secondary-button"
-              >Learn More <i class="fa-solid fa-right-long"></i
-            ></a>
-          </div>
-          <div class="features-card flex">
-            <img src="./assets/asset 14.svg" alt="" />
-            <h3>Five second tests</h3>
-            <p>Discover how people group and label information.</p>
-            <a href="#" class="secondary-button"
-              >Learn More <i class="fa-solid fa-right-long"></i
-            ></a>
+    <!-- services section -->
+    <section class="services-section" id="services">
+      <div class="container services-header">
+        <div class="services-header-upper">
+          <h1>Our Services</h1>
+          <div class="view-btn-container">
+            <a href="#" class="secondary-button service-view-btn">View All Services</a>
+            <i class="fa-solid fa-arrow-up-long service-view-btn-arrow"></i>
           </div>
         </div>
+        <p>With our expertise, we offer a range of services to support your business growth and success</p>
       </div>
-    </section>
 
-    <!-- big features section -->
-    <section class="big-features-section" id="pricing">
-      <div class="container flex big-features-container">
-        <div class="big-features-left">
-          <img src="./assets/asset 15.png" alt="" />
+      <div class="container flex services-container">
+        <div class="services-left">
+          <img src="./assets/group_img_2.jpg" alt="" />
         </div>
-        <div class="big-features-right">
-          <p>Effortless validation for</p>
-          <h2>Design Professionals</h2>
-          <p>
-            Test interfaces, interaction flows, iconography and more, to help
-            you create intuitive and delightful experiences for your users.
-          </p>
-          <div class="container small-features-container">
-            <div class="big-features-bg-image">
-              <img src="./assets/asset 16.png" alt="write image" />
-            </div>
-            <div class="mid-features-bg-image">
-              <p>
-                The navigation test is god's gift to UI designers, it probably
-                has the best power-to-simplicity ratio of any software, ever.
-              </p>
-            </div>
-            <div class="container flex low-features-container">
-              <div class="features-image-sub">
-                <img src="./assets/asset 17.png" alt="human image" />
+        <div class="services-right">
+          <div class="service-grid">
+            <div class="grid-item">
+              <div class="icon-wrapper">
+                <i class="fa-regular fa-file"></i>
               </div>
-              <div class="features-desc-sub">
-                <p>Nick Franklin</p>
-                <p>Chief Executive Officer</p>
+              <h3>Accounting & Tax</h3>
+              <p>Personalized tax and accounting solutions to maximize your resources and keep you compliant.</p>
+            </div>
+            <div class="grid-item">
+              <div class="icon-wrapper">
+                <i class="fa-solid fa-list-ul"></i>
               </div>
+              <h3>ASIC Compliance</h3>
+              <p>We help businesses stay ASIC-compliant and meet corporate governance requirements.</p>
+            </div>
+            <div class="grid-item">
+              <div class="icon-wrapper">
+                <i class="fa-solid fa-briefcase"></i>
+              </div>
+              <h3>Business Structuring</h3>
+              <p>We help businesses choose the right structure for tax efficiency and asset protection.</p>
+            </div>
+            <div class="grid-item">
+              <div class="icon-wrapper">
+                <div class="aud-icon">A$</div>
+              </div>
+              <h3>Bookkeeping & Payroll</h3>
+              <p>We handle your bookkeeping, payroll, and compliance so you can grow your business.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="big-features-section" id="resources">
-      <div
-        class="container flex big-features-container"
-        id="second-big-features"
-      >
-        <div class="big-features-left">
-          <img src="./assets/asset 20.png" alt="" />
-        </div>
-        <div class="big-features-right">
-          <p>Optimisation for</p>
-          <h2>Marketers</h2>
-          <p>
-            Fine-tune landing pages, messaging, and creative, helping you
-            optimise conversion rates on marketing campaigns and product
-            launches.
-          </p>
-          <div class="container small-features-container">
-            <div class="big-features-bg-image">
-              <img src="./assets/asset 18.png" alt="write image" />
-            </div>
-            <div class="mid-features-bg-image">
-              <p>
-                We use UsabilityHub tests to help us make decisions for various
-                projects. From web and mobile design to marketing activities.
-              </p>
-            </div>
-            <div class="container flex low-features-container">
-              <div class="features-image-sub">
-                <img src="./assets/asset 19.png" alt="human image" />
-              </div>
-              <div class="features-desc-sub">
-                <p>Rick van de Ven</p>
-                <p>Digital Marketing Analyst</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="big-features-section">
-      <div class="container flex big-features-container">
-        <div class="big-features-left">
-          <img src="./assets/asset 21.png" alt="" />
-        </div>
-        <div class="big-features-right">
-          <p>Easier decision making for</p>
-          <h2>Product Managers</h2>
-          <p>
-            Ensure you're delivering the right features to the right customers
-            by validating product concepts with your target audience.
-          </p>
-          <div class="container small-features-container">
-            <div class="big-features-bg-image">
-              <img src="./assets/asset 22.png" alt="write image" />
-            </div>
-            <div class="mid-features-bg-image">
-              <p>
-                Adopting UsabilityHub got us into the habit of asking our users
-                questions before locking in decisions.
-              </p>
-            </div>
-            <div class="container flex low-features-container">
-              <div class="features-image-sub">
-                <img src="./assets/asset 23.png" alt="human image" />
-              </div>
-              <div class="features-desc-sub">
-                <p>Ron Diorio</p>
-                <p>VP Innovation & New Products</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- example section -->
-    <section class="examples-section">
-      <div class="container">
-        <div class="examples-header flex">
-          <h2 class="examples-heading-text">
-            One platform, endless possibilities
-          </h2>
-          <a href="#" class="secondary-button"
-            >See more examples <i class="fa-solid fa-right-long"></i
-          ></a>
-        </div>
-        <div class="examples-area flex">
-          <a href="#" class="examples-card">
-            <h3 class="card-text">
-              Can users complete task in my software interface?
-            </h3>
-          </a>
-          <a
-            href="#"
-            class="examples-card"
-            style="
-              background: linear-gradient(rgb(0, 0, 0, 0.1), rgb(0, 0, 0, 0.8)),
-                url(./assets/asset\ 32.jpeg);
-              background-size: cover;
-            "
-          >
-            <h3 class="card-text">
-              Can users find important pages on my website?
-            </h3>
-          </a>
-          <a href="#" class="examples-card">
-            <h3 class="card-text">is my website's intended audience clear?</h3>
-          </a>
-          <a href="#" class="examples-card">
-            <h3 class="card-text">
-              Do vistitors understand what a page is about?
-            </h3>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- cta section -->
-    <section class="cta-section">
-      <div class="container flex cta-section-container">
-        <h2>Start testing today</h2>
-        <p>Take the guesswork out of design decisions</p>
-        <a href="#" class="primary-button">Get Started</a>
-      </div>
-    </section>
-
-    <!-- panel section -->
-    <section class="panel-section">
-      <div class="container panel-container flex">
-        <div class="panel-left">
-          <div class="panel-written">
-            <h2>No participants?<br />No problem.</h2>
+    <!-- about section -->
+    <section class="about-section" id="about">
+      <div class="container about-container flex">
+        <div class="about-left">
+          <div class="about-written">
+            <h1>About Us</h1>
             <p>
-              Our integrated panel allows you to quickly and affordably recruit
-              research participants that precisely match your target audience.
+              Tax Rizz is a chartered accounting firm that understands the complexities of tax laws and financial regulations. With a team of experienced professionals and a commitment to excellence, we offer a comprehensive range of services to our clients and make it personalized to meet all their tax and accounting needs.
             </p>
-            <h2>Our panel includes:</h2>
+            <h3>Who is behind TaxRirz</h3>
           </div>
-          <div class="panel-property flex">
-            <ul>
-              <li>530k+ panel participants</li>
-              <li>35+ demographic options</li>
-              <li>Free demographic testing</li>
-            </ul>
-            <ul>
-              <li>Coverage in 100+ countries</li>
-              <li>Average 2hr turn around time</li>
-              <li>Response quality guarantee</li>
-            </ul>
+          <div class="about-property">
+            <div>
+              <h3>Jhon Doe</h3>
+              <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum.</p>
+            </div>
+            <div>
+              <h3>Jhon Doe</h3>
+              <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum.</p>
+            </div>
           </div>
-          <div class="panel-button flex">
-            <a href="#" class="primary-button">Try the panel calculation</a>
-            <p>Or</p>
-            <a href="#" class="secondary-button">Learn more</a>
+          <div class="view-btn-container">
+            <a href="#" class="secondary-button service-view-btn">Read More</a>
+            <i class="fa-solid fa-arrow-up-long view-btn-arrow"></i>
           </div>
         </div>
-        <div class="panel-right">
-          <img src="./assets/asset 20.png" alt="" />
+
+        <div class="about-right collage-wrapper">
+          <div class="collage-col col-side">
+            <img src="./assets/people-4.png" alt="Team photo" class="img-left" />
+          </div>
+
+          <div class="collage-col col-center">
+            <img src="./assets/people-1.png" alt="Award ceremony" class="img-up" />
+            <img src="./assets/people-3.png" alt="Working at desk" class="img-down" />
+            
+          </div>
+            
+          <div class="collage-col col-side">
+            <img src="./assets/people-2.png" alt="Team meeting" class="img-right" />
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- footer -->
-    <footer>
+    <!-- blog -->
+
+    <section class="blog-section" id="blog">
+    <div class="blog-container">
+        <div class="blog_left">
+            <img src="assets/group_img_3.jpg" alt="Team meeting">
+        </div>
+
+        <div class="blog_right">
+            <h1>Request A Call Back</h1>
+            <form>
+                <div class="input-group">
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" placeholder="Email Id (Optional)">
+                </div>
+                <div class="input-group">
+                    <textarea placeholder="Message" rows="4"></textarea>
+                </div>
+
+                <div class="form-footer">
+                    <div class="checkbox-container">
+                        <input type="checkbox" required>
+                        <span>I accept Terms & Conditions</span>
+                    </div>
+                    
+                    <div class="captcha-box">
+                      <input type="checkbox" required>
+                      <span>I am not a robot</span>
+                      <img src="assets/captcha_img.png" alt="captcha">
+                    </div>
+                </div>
+
+                <div class="blog-view-btn-container">
+                  <a href="#" class="secondary-button blog-view-btn">Submit</a>
+                  <i class="fa-solid fa-arrow-up-long view-btn-arrow"></i>
+                </div>
+            </form>
+          </div>
+        </div>
+    </section>
+
+    <!-- gallery -->
+
+    <section class="gallery-section" id="gallery">
+      <div class="gallery-container container">
+        <div class="gallery-header">
+          <h1 class="gallery-title">Read Our <br> Latest Ideas</h1>
+           <div class="gallery-view-btn-container">
+              <a href="#" class="secondary-button gallery-view-btn">Read All</a>
+              <i class="fa-solid fa-arrow-up-long gallery-view-btn-arrow"></i>
+            </div>
+        </div>
+
+        <div class="gallery-list">
+          <div class="gallery-item">
+            <span class="date">29 Jan, 2026</span>
+            <p class="gallery-title">Smart Tax Planning Strategies Every Small Business Owner Should Know</p>
+            <i class="fa-solid fa-arrow-up-long gallery-view-btn-arrow"></i>
+          </div>
+          <div class="gallery-item">
+            <span class="date">29 Jan, 2026</span>
+            <p class="gallery-title">Common Accounting Mistakes That Can Cost You Big in Taxes and Financial Plans</p>
+            <i class="fa-solid fa-arrow-up-long gallery-view-btn-arrow"></i>
+          </div>
+          <div class="gallery-item">
+            <span class="date">29 Jan, 2026</span>
+            <p class="gallery-title">Bookkeeping Basics: How Accurate Records Save You Money at Tax Time</p>
+            <i class="fa-solid fa-arrow-up-long gallery-view-btn-arrow"></i>
+          </div>
+        </div>
+      </div>
+      <div class="container subscribe-banner">
+        <h2 class="subscribe-title">Subscribe to our <br> latest RIZZ</h2>
+        <form class="subscribe-form">
+            <input type="email" placeholder="Enter email" required>
+            <button type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    
+    <footer id="contact">
       <div class="container flex footer-container">
-        <a href="#" class="company-logo">
-          <img src="assets/asset 0.png" alt="company logo" />
-        </a>
+        <div class="company_container">
+          <a href="#" class="company-logo">
+            <img src="https://taxrizz.com.au/wp-content/uploads/2024/03/tax-rizz-svg-01-01-1-1.svg" alt="Company logo" />
+          </a>
+          <img src="assets/comp_img.png" alt="Company images">
+        </div>
+
         <div class="link-column flex">
-          <h3>Product</h3>
-          <a href="#" class="hover-link">Overview</a>
-          <a href="#" class="hover-link">Pricing</a>
-          <a href="#" class="hover-link">Research panel</a>
-          <a href="#" class="hover-link">Customers</a>
-          <a href="#" class="hover-link">Status page</a>
-          <a href="#" class="hover-link">Status page</a>
-          <a href="#" class="hover-link">Sign up</a>
-          <a href="#" class="hover-link">Book a demo</a>
+          <h3>Our Virtual Offices</h3>
+          <a href="#" class="footer-link">Clyde North VIC 3978</a>
+          <a href="#" class="footer-link">Seaford VIC 3198</a>
+          <a href="#" class="footer-link">Bentleigh East VIC 3165</a>
+          <a href="#" class="footer-link">Berwick VIC 3806</a>
         </div>
         <div class="link-column flex">
-          <h3>Card sorting</h3>
-          <a href="#" class="hover-link">Prototype testing</a>
-          <a href="#" class="hover-link">First click tests</a>
-          <a href="#" class="hover-link">Preference tests</a>
-          <a href="#" class="hover-link">Five second tests</a>
-          <a href="#" class="hover-link">Design surveys</a>
+          <h3>Quick Links</h3>
+          <a href="#" class="footer-link">About</a>
+          <a href="#" class="footer-link">Services</a>
+          <a href="#" class="footer-link">Contact</a>
+          <a href="#" class="footer-link">Tax Rizz</a>
+          <a href="#" class="footer-link">Industries</a>
         </div>
         <div class="link-column flex">
-          <h3>Resources</h3>
-          <a href="#" class="hover-link">Blog</a>
-          <a href="#" class="hover-link">Testing guides</a>
-          <a href="#" class="hover-link">Help center</a>
-          <a href="#" class="hover-link">Contact</a>
-          <a href="#" class="hover-link">Careers</a>
+          <h3>Contact</h3>
+          <div>
+            <i class="fa-solid fa-phone"></i>
+            <a href="#" class="footer-link">(03) 8789 9786</a>
+          </div>
+          <div>
+            <i class="fa-regular fa-envelope"></i>
+            <a href="#" class="footer-link">admin@taxrizz.com.au</a>
+          </div>
+          <div>
+            <i class="fa-regular fa-clock"></i>
+            <a href="#" class="footer-link">Mon - Fri: 9 AM to 5:30 PM</a>
+          </div>
+          <div>
+            <i class="fa-solid fa-location-dot"></i>
+            <a href="#" class="footer-link">Suite 6, 463 Main Street, <br> Mordialloc, VIC 3195</a>
+          </div>
         </div>
       </div>
     </footer>
 
     <!-- sub-footer -->
     <div class="subfooter">
-      <div class="container flex subfooter-container">
-        <div class="container flex subfooter-link-container">
+      <div class="container subfooter-container">
+        <div class="subfooter-link-container">
           <a class="hover-link" href="#">Privacy Policy</a>
-          <a class="hover-link" href="3">Terms & Conditions</a>
-          <a class="hover-link" href="#">Security information</a>
+          <span>||</span>
+          <a class="hover-link" href="#">Terms & Conditions</a>
         </div>
-        <div class="container flex subfooter-img-container">
-          <div>
-            <img
-              src="assets/asset 24.png"
-              class="subfooter-img"
-              alt="Facebook logo"
-            />
-          </div>
-          <div>
-            <img
-              src="assets/asset 25.png"
-              class="subfooter-img"
-              alt="Facebook logo"
-            />
-          </div>
-          <div>
-            <img
-              src="assets/asset 26.png"
-              class="subfooter-img"
-              alt="Facebook logo"
-            />
-          </div>
-          <div>
-            <img
-              src="assets/asset 27.png"
-              class="subfooter-img"
-              alt="Facebook logo"
-            />
-          </div>
+        <div class="subfooter-img-container">
+          <p>copy right @Mars Accounting Services Pty Ltd T/A Tax Rizz</p>
         </div>
       </div>
     </div>
-
-    <!-- <div class="spacer" style="height: 100vh;"></div> -->
-
-    <script
-      src="https://kit.fontawesome.com/982e33ab42.js"
-      crossorigin="anonymous"
-    ></script>
-
-    <script>
-      const toggleButton = document.getElementById("nav-toggle");
-      const navLinks = document.getElementById("nav-links");
-
-      toggleButton.addEventListener("click", () => {
-        navLinks.classList.toggle("active");
-      });
-    </script>
   </body>
 </html>
